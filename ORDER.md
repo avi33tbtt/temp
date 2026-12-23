@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 55 of 113 tasks. Remaining: 58.** Updated 2026-12-23.
+**Done: 56 of 113 tasks. Remaining: 57.** Updated 2026-12-23.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -18,7 +18,7 @@ if they differ, the repo's tracker is right.
 | 9 | EMR | [E6](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E6.md) | Patient API and assignment | E2 | 5/5 | 0 |
 | 10 | EMR | [E7](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E7.md) | Demo release | E4, E5, E6 | 4/4 | 0 |
 | 11 | EMR | [E9](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E9.md) | Front desk | E1 | 4/4 | 0 |
-| 12 | EMR | [E10](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E10.md) | Consultation and prescribing | E2, E8 | 4/5 | 1 |
+| 12 | EMR | [E10](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E10.md) | Consultation and prescribing | E2, E8 | 5/5 | 0 |
 | 13 | EMR | [E11](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E11.md) | Orders and results | E10 | 0/5 | 5 |
 | 14 | EMR | [E12](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E12.md) | Inpatient | E11 | 0/4 | 4 |
 | 15 | EMR | [E13](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E13.md) | Billing and pharmacy | E11 | 0/4 | 4 |
@@ -121,13 +121,13 @@ if they differ, the repo's tracker is right.
 - [x] E9.3 Doctor schedules and appointments
 - [x] E9.4 Walk-in tokens and queue board
 
-### 12. EMR E10 (4/5)
+### 12. EMR E10 (5/5)
 
 - [x] E10.1 Visit screen: history, vitals, problems, plan
 - [x] E10.2 Templates, repeat last visit, sign and amend
 - [x] E10.3 Prescription with dose, route, frequency, duration
 - [x] E10.4 Allergy, duplicate and interaction checks
-- [ ] E10.5 Attachments, referral and certificate printing
+- [x] E10.5 Attachments, referral and certificate printing
 
 ### 13. EMR E11 (0/5)
 
