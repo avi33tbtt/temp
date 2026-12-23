@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 66 of 113 tasks. Remaining: 47.** Updated 2026-12-23.
+**Done: 67 of 113 tasks. Remaining: 46.** Updated 2026-12-23.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -21,7 +21,7 @@ if they differ, the repo's tracker is right.
 | 12 | EMR | [E10](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E10.md) | Consultation and prescribing | E2, E8 | 5/5 | 0 |
 | 13 | EMR | [E11](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E11.md) | Orders and results | E10 | 5/5 | 0 |
 | 14 | EMR | [E12](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E12.md) | Inpatient | E11 | 4/4 | 0 |
-| 15 | EMR | [E13](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E13.md) | Billing and pharmacy | E11 | 1/4 | 3 |
+| 15 | EMR | [E13](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E13.md) | Billing and pharmacy | E11 | 2/4 | 2 |
 | 16 | EMR | [E14](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E14.md) | Administration and reports | E12, E13 | 0/4 | 4 |
 | 17 | EMR | [E15](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E15.md) | Production hardening | E14 | 0/5 | 5 |
 | 18 | PHR | [H0](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H0.md) | Skeleton | E6 | 0/4 | 4 |
@@ -144,10 +144,10 @@ if they differ, the repo's tracker is right.
 - [x] E12.3 Medicine orders and administration record
 - [x] E12.4 Discharge summary and checklist
 
-### 15. EMR E13 (1/4)
+### 15. EMR E13 (2/4)
 
 - [x] E13.1 Price list and charges from orders
-- [ ] E13.2 Invoices, payments, refunds, day close
+- [x] E13.2 Invoices, payments, refunds, day close
 - [ ] E13.3 Insurance and claim export
 - [ ] E13.4 Stock by batch and expiry, dispensing
 
