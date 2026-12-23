@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 41 of 113 tasks. Remaining: 72.** Updated 2026-12-23.
+**Done: 42 of 113 tasks. Remaining: 71.** Updated 2026-12-23.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -15,7 +15,7 @@ if they differ, the repo's tracker is right.
 | 6 | EMR | [E3](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E3.md) | FHIR export | E1 | 4/4 | 0 |
 | 7 | EMR | [E4](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E4.md) | Check in analytics apps | E3 | 4/4 | 0 |
 | 8 | EMR | [E5](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E5.md) | Context and Marketplace | E2, P10 | 4/4 | 0 |
-| 9 | EMR | [E6](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E6.md) | Patient API and assignment | E2 | 3/5 | 2 |
+| 9 | EMR | [E6](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E6.md) | Patient API and assignment | E2 | 4/5 | 1 |
 | 10 | EMR | [E7](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E7.md) | Demo release | E4, E5, E6 | 0/4 | 4 |
 | 11 | EMR | [E9](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E9.md) | Front desk | E1 | 0/4 | 4 |
 | 12 | EMR | [E10](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E10.md) | Consultation and prescribing | E2, E8 | 0/5 | 5 |
@@ -99,12 +99,12 @@ if they differ, the repo's tracker is right.
 - [x] E5.3 Sync Marketplace forms with checksums
 - [x] E5.4 Offer Marketplace forms from the cached index
 
-### 9. EMR E6 (3/5)
+### 9. EMR E6 (4/5)
 
 - [x] E6.1 One-time invite and patient sign-in
 - [x] E6.2 Doctor assigns, schedules and stops fields
 - [x] E6.3 Tasks, submit and history calls
-- [ ] E6.4 Contract document and test fixtures
+- [x] E6.4 Contract document and test fixtures
 - [ ] E6.5 Doctor charts with patient-reported mark and flags
 
 ### 10. EMR E7 (0/4)
