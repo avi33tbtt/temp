@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 25 of 113 tasks. Remaining: 88.** Updated 2026-12-23.
+**Done: 26 of 113 tasks. Remaining: 87.** Updated 2026-12-23.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -11,7 +11,7 @@ if they differ, the repo's tracker is right.
 | 2 | EMR | [E8](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E8.md) | Terminology | E0 | 5/5 | 0 |
 | 3 | EMR | [E1](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E1.md) | Records | E0 | 6/6 | 0 |
 | 4 | EMR | [E2](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E2.md) | Forms | E1 | 6/6 | 0 |
-| 5 | VCEI | [P10](https://github.com/avi33tbtt/VibeRounds-Clinical-Extension-Infrastructure-VCEI/blob/main/tracker/P10.md) | EMR form export | E0 | 4/5 | 1 |
+| 5 | VCEI | [P10](https://github.com/avi33tbtt/VibeRounds-Clinical-Extension-Infrastructure-VCEI/blob/main/tracker/P10.md) | EMR form export | E0 | 5/5 | 0 |
 | 6 | EMR | [E3](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E3.md) | FHIR export | E1 | 0/4 | 4 |
 | 7 | EMR | [E4](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E4.md) | Check in analytics apps | E3 | 0/4 | 4 |
 | 8 | EMR | [E5](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E5.md) | Context and Marketplace | E2, P10 | 0/4 | 4 |
@@ -70,13 +70,13 @@ if they differ, the repo's tracker is right.
 - [x] E2.5 BMI calculation
 - [x] E2.6 Trend charts
 
-### 5. VCEI P10 (4/5)
+### 5. VCEI P10 (5/5)
 
 - [x] P10.1 Copy the `vcei-form/1` schema into `schema/`
 - [x] P10.2 Export from the Studio draft: fields, contexts, audience, rules, skip logic, calculations
 - [x] P10.3 Report anything that cannot be carried over
 - [x] P10.4 Download button
-- [ ] P10.5 Publish by pull request to Marketplace `emr/forms/<id>/` with `emr/manifest.json` and a checker
+- [x] P10.5 Publish by pull request to Marketplace `emr/forms/<id>/` with `emr/manifest.json` and a checker
 
 ### 6. EMR E3 (0/4)
 
