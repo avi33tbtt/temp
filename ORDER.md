@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 77 of 113 tasks. Remaining: 36.** Updated 2026-12-23.
+**Done: 78 of 113 tasks. Remaining: 35.** Updated 2026-12-23.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -24,7 +24,7 @@ if they differ, the repo's tracker is right.
 | 15 | EMR | [E13](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E13.md) | Billing and pharmacy | E11 | 4/4 | 0 |
 | 16 | EMR | [E14](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E14.md) | Administration and reports | E12, E13 | 4/4 | 0 |
 | 17 | EMR | [E15](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E15.md) | Production hardening | E14 | 2/5 | 3 |
-| 18 | PHR | [H0](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H0.md) | Skeleton | E6 | 2/4 | 2 |
+| 18 | PHR | [H0](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H0.md) | Skeleton | E6 | 3/4 | 1 |
 | 19 | PHR | [H1](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H1.md) | Join and sign-in | H0 | 0/3 | 3 |
 | 20 | PHR | [H2](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H2.md) | Tasks and entry | H1 | 0/4 | 4 |
 | 21 | PHR | [H3](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H3.md) | History and export | H2 | 0/3 | 3 |
@@ -166,11 +166,11 @@ if they differ, the repo's tracker is right.
 - [x] E15.4 Monitoring, error alerts, safe upgrades
 - [ ] E15.5 Slow or lost network, load test, languages
 
-### 18. PHR H0 (2/4)
+### 18. PHR H0 (3/4)
 
 - [x] H0.1 API, web, lint, tests, CI
 - [x] H0.2 Copy `packages/core` from the EMR with checksums
-- [ ] H0.3 Migrations with the shared clinical columns
+- [x] H0.3 Migrations with the shared clinical columns
 - [ ] H0.4 Fake EMR patient API from the contract fixtures
 
 ### 19. PHR H1 (0/3)
