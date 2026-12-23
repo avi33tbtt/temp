@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 49 of 113 tasks. Remaining: 64.** Updated 2026-12-23.
+**Done: 50 of 113 tasks. Remaining: 63.** Updated 2026-12-23.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -17,7 +17,7 @@ if they differ, the repo's tracker is right.
 | 8 | EMR | [E5](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E5.md) | Context and Marketplace | E2, P10 | 4/4 | 0 |
 | 9 | EMR | [E6](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E6.md) | Patient API and assignment | E2 | 5/5 | 0 |
 | 10 | EMR | [E7](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E7.md) | Demo release | E4, E5, E6 | 4/4 | 0 |
-| 11 | EMR | [E9](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E9.md) | Front desk | E1 | 2/4 | 2 |
+| 11 | EMR | [E9](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E9.md) | Front desk | E1 | 3/4 | 1 |
 | 12 | EMR | [E10](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E10.md) | Consultation and prescribing | E2, E8 | 0/5 | 5 |
 | 13 | EMR | [E11](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E11.md) | Orders and results | E10 | 0/5 | 5 |
 | 14 | EMR | [E12](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E12.md) | Inpatient | E11 | 0/4 | 4 |
@@ -114,11 +114,11 @@ if they differ, the repo's tracker is right.
 - [x] E7.3 Security and limits documents
 - [x] E7.4 End-to-end run
 
-### 11. EMR E9 (2/4)
+### 11. EMR E9 (3/4)
 
 - [x] E9.1 Registration, facility number, ID card print
 - [x] E9.2 Duplicate warning and merge with undo
-- [ ] E9.3 Doctor schedules and appointments
+- [x] E9.3 Doctor schedules and appointments
 - [ ] E9.4 Walk-in tokens and queue board
 
 ### 12. EMR E10 (0/5)
