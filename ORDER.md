@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 28 of 113 tasks. Remaining: 85.** Updated 2026-12-23.
+**Done: 29 of 113 tasks. Remaining: 84.** Updated 2026-12-23.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -12,7 +12,7 @@ if they differ, the repo's tracker is right.
 | 3 | EMR | [E1](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E1.md) | Records | E0 | 6/6 | 0 |
 | 4 | EMR | [E2](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E2.md) | Forms | E1 | 6/6 | 0 |
 | 5 | VCEI | [P10](https://github.com/avi33tbtt/VibeRounds-Clinical-Extension-Infrastructure-VCEI/blob/main/tracker/P10.md) | EMR form export | E0 | 5/5 | 0 |
-| 6 | EMR | [E3](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E3.md) | FHIR export | E1 | 2/4 | 2 |
+| 6 | EMR | [E3](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E3.md) | FHIR export | E1 | 3/4 | 1 |
 | 7 | EMR | [E4](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E4.md) | Check in analytics apps | E3 | 0/4 | 4 |
 | 8 | EMR | [E5](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E5.md) | Context and Marketplace | E2, P10 | 0/4 | 4 |
 | 9 | EMR | [E6](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E6.md) | Patient API and assignment | E2 | 0/5 | 5 |
@@ -78,11 +78,11 @@ if they differ, the repo's tracker is right.
 - [x] P10.4 Download button
 - [x] P10.5 Publish by pull request to Marketplace `emr/forms/<id>/` with `emr/manifest.json` and a checker
 
-### 6. EMR E3 (2/4)
+### 6. EMR E3 (3/4)
 
 - [x] E3.1 Map tables to FHIR R4 NDJSON and Bundle
 - [x] E3.2 De-identify
-- [ ] E3.3 Choose patients and audit the export
+- [x] E3.3 Choose patients and audit the export
 - [ ] E3.4 Blood pressure rows
 
 ### 7. EMR E4 (0/4)
