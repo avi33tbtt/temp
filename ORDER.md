@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 19 of 113 tasks. Remaining: 94.** Updated 2026-12-23.
+**Done: 20 of 113 tasks. Remaining: 93.** Updated 2026-12-23.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -10,7 +10,7 @@ if they differ, the repo's tracker is right.
 | 1 | EMR | [E0](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E0.md) | Skeleton and form format | nothing | 4/4 | 0 |
 | 2 | EMR | [E8](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E8.md) | Terminology | E0 | 5/5 | 0 |
 | 3 | EMR | [E1](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E1.md) | Records | E0 | 6/6 | 0 |
-| 4 | EMR | [E2](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E2.md) | Forms | E1 | 4/6 | 2 |
+| 4 | EMR | [E2](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E2.md) | Forms | E1 | 5/6 | 1 |
 | 5 | VCEI | [P10](https://github.com/avi33tbtt/VibeRounds-Clinical-Extension-Infrastructure-VCEI/blob/main/tracker/P10.md) | EMR form export | E0 | 0/5 | 5 |
 | 6 | EMR | [E3](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E3.md) | FHIR export | E1 | 0/4 | 4 |
 | 7 | EMR | [E4](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E4.md) | Check in analytics apps | E3 | 0/4 | 4 |
@@ -61,13 +61,13 @@ if they differ, the repo's tracker is right.
 - [x] E1.5 Observations, medicines, procedures, allergies, immunisations
 - [x] E1.6 Correct and mark entered-in-error
 
-### 4. EMR E2 (4/6)
+### 4. EMR E2 (5/6)
 
 - [x] E2.1 Import a form file with version and checksum
 - [x] E2.2 Render fields, units, options, skip logic
 - [x] E2.3 Save response and clinical records
 - [x] E2.4 Rules and unit check
-- [ ] E2.5 BMI calculation
+- [x] E2.5 BMI calculation
 - [ ] E2.6 Trend charts
 
 ### 5. VCEI P10 (0/5)
