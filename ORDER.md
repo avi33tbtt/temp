@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 88 of 113 tasks. Remaining: 25.** Updated 2026-12-23.
+**Done: 89 of 113 tasks. Remaining: 24.** Updated 2026-12-23.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -27,7 +27,7 @@ if they differ, the repo's tracker is right.
 | 18 | PHR | [H0](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H0.md) | Skeleton | E6 | 4/4 | 0 |
 | 19 | PHR | [H1](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H1.md) | Join and sign-in | H0 | 3/3 | 0 |
 | 20 | PHR | [H2](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H2.md) | Tasks and entry | H1 | 4/4 | 0 |
-| 21 | PHR | [H3](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H3.md) | History and export | H2 | 2/3 | 1 |
+| 21 | PHR | [H3](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H3.md) | History and export | H2 | 3/3 | 0 |
 | 22 | PHR | [H4](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H4.md) | Real EMR and release | H3 | 0/3 | 3 |
 | 23 | CIP | [C0](https://github.com/avi33tbtt/Vibe-Rounds---CIP/blob/main/tracker/C0.md) | Skeleton | E6 | 0/3 | 3 |
 | 24 | CIP | [C1](https://github.com/avi33tbtt/Vibe-Rounds---CIP/blob/main/tracker/C1.md) | Identity and consent | C0 | 0/3 | 3 |
@@ -186,11 +186,11 @@ if they differ, the repo's tracker is right.
 - [x] H2.3 Save locally, send from outbox
 - [x] H2.4 Show unsent and rejected values
 
-### 21. PHR H3 (2/3)
+### 21. PHR H3 (3/3)
 
 - [x] H3.1 Pull history from all channels
 - [x] H3.2 Simple trends
-- [ ] H3.3 Download own data as FHIR
+- [x] H3.3 Download own data as FHIR
 
 ### 22. PHR H4 (0/3)
 
