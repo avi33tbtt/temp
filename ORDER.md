@@ -1,6 +1,6 @@
 # Order of work
 
-**Done: 98 of 113 tasks. Remaining: 15.** Updated 2026-12-24.
+**Done: 99 of 113 tasks. Remaining: 14.** Updated 2026-12-24.
 
 Phases are listed so that needs come first. The counts and ticks below are a copy of each repo's tracker;
 if they differ, the repo's tracker is right.
@@ -31,7 +31,7 @@ if they differ, the repo's tracker is right.
 | 22 | PHR | [H4](https://github.com/avi33tbtt/Vibe-Rounds---PHR/blob/main/tracker/H4.md) | Real EMR and release | H3 | 3/3 | 0 |
 | 23 | CIP | [C0](https://github.com/avi33tbtt/Vibe-Rounds---CIP/blob/main/tracker/C0.md) | Skeleton | E6 | 3/3 | 0 |
 | 24 | CIP | [C1](https://github.com/avi33tbtt/Vibe-Rounds---CIP/blob/main/tracker/C1.md) | Identity and consent | C0 | 3/3 | 0 |
-| 25 | CIP | [C2](https://github.com/avi33tbtt/Vibe-Rounds---CIP/blob/main/tracker/C2.md) | Entry | C1 | 0/4 | 4 |
+| 25 | CIP | [C2](https://github.com/avi33tbtt/Vibe-Rounds---CIP/blob/main/tracker/C2.md) | Entry | C1 | 1/4 | 3 |
 | 26 | CIP | [C3](https://github.com/avi33tbtt/Vibe-Rounds---CIP/blob/main/tracker/C3.md) | One real channel | C2, H4 | 0/3 | 3 |
 | 27 | EMR | [E16](https://github.com/avi33tbtt/Vibe-Rounds-Contextual-EMR/blob/main/tracker/E16.md) | Go-live gates | E15, a facility | 0/5 | 5 |
 
@@ -210,9 +210,9 @@ if they differ, the repo's tracker is right.
 - [x] C1.2 Record consent and allow unlink
 - [x] C1.3 Audit without keeping message text
 
-### 25. CIP C2 (0/4)
+### 25. CIP C2 (1/4)
 
-- [ ] C2.1 Ask for one assigned field
+- [x] C2.1 Ask for one assigned field
 - [ ] C2.2 Parse number and unit
 - [ ] C2.3 Confirm, then submit
 - [ ] C2.4 Urgent-words reply
